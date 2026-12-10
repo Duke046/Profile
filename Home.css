@@ -1,0 +1,433 @@
+ .HeroSection{
+     background-image:url(hero\ sec\ background.png) ;
+        height: 500px;
+        width: 100%;
+        margin: 0%;
+        padding: 0%;
+        margin-top:0%;
+        
+    }
+    .wel{
+        position: absolute;
+        margin-top: 150px;
+        font-size:3.8rem;
+        font-weight: 600;
+        font-family: system-ui,;
+        margin-left: 40px;
+    }
+    .bio{
+        position: absolute;
+        margin-top: 200px;
+        max-width: 930px;
+        margin-left: 40px;
+    }
+    .MyImage{
+        position: absolute;
+        margin-top: 110px;
+        margin-left: 1400px;
+        width: 270px;
+        height: 270px;
+    }
+    .Logo{
+    width: 90px;
+    height: 90px;
+    margin-left: 20px;
+}
+    .NavBar{
+       display: flex;
+    align-items: center;
+    position: sticky;
+    z-index: 10;
+    width: min(1010px, calc(100% - 48px));
+    height: 70px;
+    margin: 24px auto 18px;
+    background: blueviolet;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.322);
+    }
+    
+    .Nav{
+        display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: auto;
+    margin-right: 95px;
+    font-size:1rem;
+     cursor: pointer;
+     color: white;
+
+    }
+    .Nav a{
+        color: inherit;
+        text-decoration: none;
+    }
+    body{
+        margin: 0px;
+        padding: 0;
+    }
+    .Herobtn{
+            display: inline-grid;
+            place-items: center;
+        position: absolute;
+        margin-top: 300px;
+    height: 55px;
+    width: 160px;
+    font-size: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: none;
+    border-radius: 35px;
+    background-color:blueviolet;
+    color: rgb(255, 248, 230);
+    margin-left: 40px;
+    text-decoration: none;
+    
+}
+.Herobtn:hover{
+    border-radius: 25px;
+    background-color: rgb(23, 21, 29) ;
+    color: blueviolet;
+  
+    
+}
+.Herobtn2{
+        display: inline-grid;
+        place-items: center;
+        position: absolute;
+        margin-top: 300px;
+        margin-left: 250px;
+    height: 55px;
+    width: 160px;
+    font-size: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: none;
+    border-radius: 35px;
+    background-color:blueviolet;
+    color: rgb(255, 248, 230);
+    text-decoration: none;
+    
+}
+.Herobtn2:hover{
+    border-radius: 25px;
+    background-color: rgb(23, 21, 29) ;
+    color: blueviolet;
+    
+    
+}
+.SelWork{
+    background-image:url(Services\ Background.png);
+    height:100%;
+    background-repeat: no-repeat;
+}
+.SelWork div img{
+    transition: transform 220ms ease;
+    cursor: pointer;
+}
+.SelWork div img:hover{
+    transform: scale(1.04);
+}
+.Ms{
+    position: absolute;
+        margin-top: 250px;
+        font-size:3.8rem;
+        font-weight: 600;
+        font-family: system-ui,;
+        margin-left: 790px;
+       color: white;
+}
+.Mss{
+     position: absolute;
+        margin-top: 50px;
+        font-size:3.8rem;
+        font-weight: 600;
+        font-family: system-ui,;
+        margin-left: 790px;
+       color: blueviolet;
+}
+.services{
+    min-height: 620px;
+    padding: 110px 24px;
+    background: #f1edf7;
+}
+.services-heading {
+    max-width: 1120px;
+    margin: 0 auto 44px;
+}
+.services-heading p {
+    margin: 0 0 12px;
+    color: blueviolet;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+.Mss{
+    position: static;
+    display: block;
+    margin: 0;
+    color: rgb(23, 21, 29);
+    font-size: 3.8rem;
+    font-weight: 600;
+    font-family: system-ui, sans-serif;
+}
+.service-list {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+.service-card {
+    min-height: 280px;
+    padding: 30px;
+    border: 1px solid rgba(23, 21, 29, 0.07);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.78);
+    box-shadow: 0 12px 32px rgba(23, 21, 29, 0.06);
+    transition: transform 180ms ease, background 180ms ease;
+}
+.service-card:hover {
+    transform: translateY(-6px);
+    background: white;
+}
+.service-number {
+    color: blueviolet;
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+.service-card h3 {
+    margin: 58px 0 12px;
+    color: rgb(23, 21, 29);
+    font-size: 1.55rem;
+}
+.service-card p {
+    margin: 0;
+    color: #68646f;
+    line-height: 1.7;
+}
+.contact-section {
+    padding: 100px 24px;
+    color: white;
+    background: rgb(23, 21, 29);
+}
+.contact-heading {
+    max-width: 760px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+.contact-heading > p:first-child {
+    margin: 0 0 16px;
+    color: #bda9f7;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+.contact-heading h2 {
+    margin: 0;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1;
+    letter-spacing: -0.055em;
+}
+.contact-heading h2 span { color: #bda9f7; }
+.contact-intro {
+    max-width: 540px;
+    margin: 20px auto 0;
+    color: #aaa5af;
+    line-height: 1.7;
+}
+.contact-options {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+.contact-option {
+    min-height: 110px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    color: white;
+    background: rgba(255, 255, 255, 0.06);
+    transition: transform 180ms ease, background 180ms ease;
+}
+.contact-option:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.11);
+}
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    color: white;
+    background: blueviolet;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+.contact-option strong, .contact-option small { display: block; }
+.contact-option strong { margin-bottom: 5px; font-size: 1rem; }
+.contact-option small { color: #aaa5af; font-size: 0.84rem; }
+.contact-arrow { margin-left: auto; color: #bda9f7; font-size: 1.2rem; }
+.footer {
+    min-height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px max(24px, calc((100% - 1120px) / 2));
+    color: white;
+    background: rgb(23, 21, 29);
+}
+.footer-logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+.footer p {
+    margin: 0;
+    color: #aaa5af;
+    font-size: 0.82rem;
+}
+@media (max-width: 900px) {
+    .Mss { font-size: 3rem; }
+    .service-list { grid-template-columns: 1fr; }
+    .contact-options { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+    .services { padding: 76px 20px; }
+    .Mss { font-size: 2.5rem; }
+    .footer {
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+.HeroSection {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+.Ms {
+    position: static;
+    display: block;
+    margin: 0 0 36px;
+    color: white;
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+    text-align: center;
+}
+.SelWork {
+    padding: 80px 24px;
+    background-size: cover;
+    background-position: center;
+}
+.work-gallery {
+    width: min(1120px, 100%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+.work-image {
+    width: 100%;
+    height: 300px;
+    margin: 0;
+    border-radius: 14px;
+    object-fit: cover;
+}
+.SelWork > p {
+    max-width: 600px;
+    margin: 34px auto 0;
+    line-height: 1.7;
+}
+@media (max-width: 900px) {
+    .NavBar {
+        width: calc(100% - 32px);
+        margin-top: 16px;
+    }
+    .Nav {
+        gap: 18px;
+        margin-right: 24px;
+    }
+    .HeroSection {
+        box-sizing: border-box;
+        height: auto;
+        min-height: 0;
+        padding: 50px 28px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .HeroSection br { display: none; }
+    .wel, .bio, .MyImage, .Herobtn, .Herobtn2 {
+        position: static;
+        margin: 0;
+    }
+    .wel {
+        max-width: 100%;
+        font-size: clamp(2.5rem, 7vw, 3.8rem);
+        line-height: 1.1;
+    }
+    .bio {
+        max-width: 680px;
+        margin-top: 18px;
+        line-height: 1.6;
+    }
+    .MyImage {
+        width: min(270px, 65vw);
+        height: auto;
+        align-self: center;
+        margin: 28px 0;
+        border-radius: 50%;
+    }
+    .Herobtn, .Herobtn2 {
+        display: inline-grid;
+        place-items: center;
+        margin: 8px 12px 0 0;
+        cursor: pointer;
+    }
+    .work-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+    .NavBar {
+        width: calc(100% - 24px);
+        height: 62px;
+        margin: 12px auto;
+        border-radius: 15px;
+    }
+    .Logo {
+        width: 54px;
+        height: 54px;
+        margin-left: 8px;
+    }
+    .Nav {
+        gap: clamp(8px, 3vw, 16px);
+        margin-right: 10px;
+        font-size: clamp(0.72rem, 3vw, 0.9rem);
+    }
+    .HeroSection { padding: 36px 20px; }
+    .wel { font-size: clamp(2.25rem, 10vw, 3.4rem); }
+    .bio { font-size: 0.98rem; }
+    .Herobtn, .Herobtn2 {
+        width: 100%;
+        margin: 8px 0 0;
+    }
+    .SelWork { padding: 60px 20px; }
+    .work-gallery { grid-template-columns: 1fr; gap: 16px; }
+    .work-image { height: auto; max-height: 380px; object-fit: contain; }
+    .SelWork > p { font-size: 0.95rem; }
+    .services { min-height: 0; }
+    .service-card { min-height: 220px; }
+    .contact-section { padding: 76px 20px; }
+    .contact-option { gap: 12px; padding: 18px 14px; }
+    .contact-option small { overflow-wrap: anywhere; }
+    .footer-logo { width: 72px; height: 72px; }
